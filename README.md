@@ -22,3 +22,9 @@ chezmoi apply
 # or refresh all
 chezmoi apply --init --refresh-externals
 ```
+
+## About 
+this chezmoi doesn't install these below packages
+* godot
+* tiled 
+* gh
