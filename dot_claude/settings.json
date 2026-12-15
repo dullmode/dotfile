@@ -14,39 +14,9 @@
   "alwaysThinkingEnabled": true,
   "hooks": {
     "PreToolUse": [],
-    "PostToolUse": [
-      {
-        "matcher": "",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "espeak-ng -v en+f1 -p 1000 'Tool finished'"
-          }
-        ]
-      }
-    ],
-    "Notification": [
-      {
-        "matcher": "",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "espeak-ng -v en+f1 -p 1000 'Check notification'"
-          }
-        ]
-      }
-    ],
-    "UserPromptSubmit": [
-      {
-        "matcher": "",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "espeak-ng -v en+f1 -p 1000 'Prompt submitted'"
-          }
-        ]
-      }
-    ],
+    "PostToolUse": [],
+    "Notification": [],
+    "UserPromptSubmit": [],
     "Stop": [
       {
         "matcher": "",
@@ -58,49 +28,9 @@
         ]
       }
     ],
-    "SubagentStop": [
-      {
-        "matcher": "",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "espeak-ng -v en+f1 -p 1000 'Subagent stopped'"
-          }
-        ]
-      }
-    ],
-    "PreCompact": [
-      {
-        "matcher": "",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "espeak-ng -v en+f1 -p 1000 'Compacting context'"
-          }
-        ]
-      }
-    ],
-    "SessionStart": [
-      {
-        "matcher": "",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "espeak-ng -v en+f1 -p 1000 'Session started'"
-          }
-        ]
-      }
-    ],
-    "SessionEnd": [
-      {
-        "matcher": "",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "espeak-ng -v en+f1 -p 1000 'Session ended'"
-          }
-        ]
-      }
-    ]
+    "SubagentStop": [],
+    "PreCompact": [],
+    "SessionStart": [],
+    "SessionEnd": []
   }
 }
